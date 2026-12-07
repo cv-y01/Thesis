@@ -6,7 +6,7 @@ This repository contains code only. Data, trained models, results and figures ar
 
 ## Data
 
-The analyses use the (MORA) dataset of the Municipality of Amsterdam, which is published through the municipal API. Because the API was incomplete at the time of data collection, the municipal data team, responsible for populating the API, provided a bulk data extract as an alternative to API access (27 July 2026). The data are not included in this repository.
+The analyses use the (MORA) dataset of the Municipality of Amsterdam, which is published through the municipal API. Because the API was incomplete at the time of data collection (due to ongoing technical work), the municipal data team, responsible for populating the API, provided a bulk data extract as an alternative to API access (27 July 2026). The data are not included in this repository.
 
 Place the extract at:
 
