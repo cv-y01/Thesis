@@ -60,6 +60,6 @@ Analyses were run with Python 3.11.13. Install the packages with:
 pip install -r requirements.txt
 ```
 
-The SHAP analyses were run in a separate environment with NumPy 2.3.5; all other analyses used NumPy 2.4.6 (see Appendix D of the thesis).
+The SHAP analyses were run in a separate environment with NumPy 2.3.5; all other analyses used NumPy 2.4.6.
 
 Random procedures use seed 42 unless otherwise specified for sensitivity analyses.
